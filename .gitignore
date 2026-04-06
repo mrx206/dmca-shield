@@ -1,0 +1,37 @@
+# Secrets & credentials
+config.py
+credentials.json
+token.json
+
+# Runtime data
+dmca_status.json
+processed_emails.json
+failed_emails.json
+dmca_tracker.json
+gist_meta.json
+domains_cache.txt
+dmca_urls.txt
+dmca_google_check.txt
+gsc_mesajlar.txt
+guvenlik_sorunlari.txt
+restored_urls.txt
+
+# Logs
+*.log
+
+# Chrome profile
+chrome_profile/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Screenshots
+screenshots/
+
+# Archives
+*.zip
